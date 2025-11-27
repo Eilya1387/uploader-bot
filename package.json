@@ -1,0 +1,17 @@
+{
+  "name": "uploader-bot",
+  "version": "1.0.0",
+  "main": "uploader.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "sqlite3": "^5.1.7",
+    "telegraf": "^4.16.3"
+  }
+}
